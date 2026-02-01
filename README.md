@@ -16,5 +16,6 @@ my name is Louis, and i'm a developer who works primarily in C#, although will o
 </p>
 
 <!-- my own theme would be nice someday... -->
+<!-- setting up these as my own instance instead of theirs is my goal from now on. DEPLOYMENT_PAUSED is getting a bit common here.-->
 [![Professor-Heavy's GitHub stats](https://github-readme-stats.vercel.app/api?username=professor-heavy&show_icons=true&theme=ambient_gradient)](https://github.com/anuraghazra/github-readme-stats)
 [![Professor-Heavy's WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=ProfessorHeavy&theme=ambient_gradient)](https://github.com/anuraghazra/github-readme-stats)
