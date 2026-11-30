@@ -1,6 +1,6 @@
 ## hey there!
 
-my name is Louis, and i'm a developer who works primarily in C#, although will occasionally contribute to repositories in a wider variety of languages. here's a run-down of what you might want to know:
+i'm a developer who works primarily in C#, although will occasionally contribute to repositories in a wider variety of languages. here's a run-down of what you might want to know:
 
 * C# developer with a specialty in .NET and WPF, with almost a decade of experience in the language and framework
 * primary expertise in frontend technologies
